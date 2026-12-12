@@ -1,0 +1,12 @@
+dataset/
+node_modules/
+code/evaluation/
+*.sqlite*
+*.csv
+*.zip
+*.jsonl
+*.log
+log.txt
+review-*.json
+.env*
+work/
