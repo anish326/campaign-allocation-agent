@@ -1,0 +1,312 @@
+[
+  {
+    "pattern": "maximum 4-second",
+    "description": "3.50s phone, “Order ahead in the app” in the short cut",
+    "fingerprint": "8e0585cfd07300f9027e05771235413d764e0171aaf5c3829470f870e939b342"
+  },
+  {
+    "pattern": "Publisher clearance",
+    "description": "5.90s “Pick the time that works for you” with selectable pickup times",
+    "fingerprint": "744238b0f92c480e148d5abd2d1d71919a165287221030a23900c8aa0f714331"
+  },
+  {
+    "pattern": "Product support",
+    "description": "9.97s Quick Share label above the unfolded screen",
+    "fingerprint": "5164fb5cccc1a527cd83a59241e3c14d87fcda53560bff8e1864d4b3478cce53"
+  },
+  {
+    "pattern": "cast-led",
+    "description": "0.10s Samsung presents over the seated cast",
+    "fingerprint": "5164fb5cccc1a527cd83a59241e3c14d87fcda53560bff8e1864d4b3478cce53"
+  },
+  {
+    "pattern": "unpriced bring",
+    "description": "1.80s “Same phones. New plan.” on blue",
+    "fingerprint": "bce220303993ea6d6fed323fcd5bfcadd2dc80da30103b6d4d8a399003d9d054"
+  },
+  {
+    "pattern": "price-led",
+    "description": "8.71s AT&T unlimited starting at $25/mo for 4 lines",
+    "fingerprint": "8b8fab6b655a1307859d2fc9a8b1b888912977de4858f22f88ef89f9e842e088"
+  },
+  {
+    "pattern": "workflow-results",
+    "description": "8.98s populated weekly shift grid",
+    "fingerprint": "16ad6e125a98b1c9f13c4936f39464addd2e9cbd77cc399733956cf37f614df8"
+  },
+  {
+    "pattern": "awareness slot requires",
+    "description": "1.10s “Still sorting shifts in the group chat?”",
+    "fingerprint": "16ad6e125a98b1c9f13c4936f39464addd2e9cbd77cc399733956cf37f614df8"
+  },
+  {
+    "pattern": "training-story",
+    "description": "1.78s outdoor run facing camera with training caption",
+    "fingerprint": "293bad0372b16adf20c752d666b973c63548a583cb1cb0c44cbd4b5d7a1a8da1"
+  },
+  {
+    "pattern": "fit placement",
+    "description": "33.81s blue open-ear clip in side profile",
+    "fingerprint": "293bad0372b16adf20c752d666b973c63548a583cb1cb0c44cbd4b5d7a1a8da1"
+  },
+  {
+    "pattern": "onboarding slot",
+    "description": "3.92s automation setup modal with trigger fields",
+    "fingerprint": "2a1a7affa8e05d31087d723fd846aeb2c12f6ac5b793c5bb0df7dbaf9ac010cf"
+  },
+  {
+    "pattern": "output-verification",
+    "description": "11.18s release notes draft with Highlights",
+    "fingerprint": "2a1a7affa8e05d31087d723fd846aeb2c12f6ac5b793c5bb0df7dbaf9ac010cf"
+  },
+  {
+    "pattern": "reminder placement",
+    "description": "21.80s purple “Start selling in minutes with payment links” card",
+    "fingerprint": "4c5da1390f077bca45a8f4215647bee25b2c180b39d62fad7e5976c57d865fa9"
+  },
+  {
+    "pattern": "test-flow",
+    "description": "24.31s example checkout with payment methods",
+    "fingerprint": "fd17d87da5adb0d87804b790ca10546b9f4699d274224f2ee6ea6750661263a2"
+  },
+  {
+    "pattern": "dialogue teaser",
+    "description": "0.81s green sweater at table without laptop",
+    "fingerprint": "fd6777dff44d2e2be3c3df52903600988c0d8c49028abc1a915558f5d1f1a8dc"
+  },
+  {
+    "pattern": "work-session",
+    "description": "0.84s presenter behind open laptop",
+    "fingerprint": "7578ceb006345aab415a7b3b06fd01e65e091cd238f7d05bd8555b7fbb4f8d1b"
+  },
+  {
+    "pattern": "commuter-story",
+    "description": "0.88s train rider in yellow holding a bar",
+    "fingerprint": "dc7d275a6f102a5648aa4aa8ed5d36e7051f96cec34810da6196d37614d35e0d"
+  },
+  {
+    "pattern": "flavor-first",
+    "description": "0.10s isolated Salted Caramel Creme wrapper in hand",
+    "fingerprint": "5e517ccb13ab0a757533749e2e9cd42c10b7b0c1c03759815dce0a9fa088a050"
+  },
+  {
+    "pattern": "only the financial",
+    "description": "financial services edition on the PDF cover",
+    "fingerprint": "c50c1a9845774426058a315cd13df788c69d6a0f3b7a485d75b79c5b83bcb733"
+  },
+  {
+    "pattern": "Use the general",
+    "description": "general API guide cover without the financial services subtitle",
+    "fingerprint": "436149af3345cc72d213fcb2203883a754e7a61485b07f5c0642692fa2a4d98c"
+  },
+  {
+    "pattern": "Demonstration inventory",
+    "description": "tilted dresser with open drawers",
+    "fingerprint": "85eb72eadac2fe88619e6b18d776ca1786d260d12796d58166e21b5145feb0a1"
+  },
+  {
+    "pattern": "model-check education",
+    "description": "“Anchoring furniture keeps homes safer” above the family",
+    "fingerprint": "7d0206d40347f7c0ed51709aea0921ab8d0cf52480e794c09eda4648c7bd4e43"
+  },
+  {
+    "pattern": "dark device",
+    "description": "black phone front and back",
+    "fingerprint": "e18adc8f9b3ce26379bcf9381a195d835cdcfd77cb8a3c228c55bbf68e153e84"
+  },
+  {
+    "pattern": "light silver",
+    "description": "silver phone front and back",
+    "fingerprint": "79069c43a8cafe1fd31c0ef3e05828386a4d047e97f28fb14c9b36ba60fe318c"
+  },
+  {
+    "pattern": "only the English",
+    "description": "English first-order caption beside black polo",
+    "fingerprint": "8cd266487c4e9871088bf087528ed68f1b453450fc54b3985e0462448953b70c"
+  },
+  {
+    "pattern": "Telugu body",
+    "description": "Telugu first-order caption beside black polo",
+    "fingerprint": "addeb20458a64a7983472c3d8a4e75a812da60031fc613c826287c1306c6a921"
+  },
+  {
+    "pattern": "black SKU",
+    "description": "all-black Air Monarch side profile",
+    "fingerprint": "55a45776c2c545654f423cf6b2a00968451663ded1795c0e50d1bb8651ae3544"
+  },
+  {
+    "pattern": "white SKU display",
+    "description": "white Air Monarch side profile",
+    "fingerprint": "303f2835db21b40bafc8947488bf045824cc6af70269988704c76a0c653b3f3f"
+  },
+  {
+    "pattern": "pantry-restock",
+    "description": "6.58s woman with a cup at kitchen counter",
+    "fingerprint": "79e9875f7eae70c29c36f8bffcf11964ed5fe72d6f5aaae1b61623057cff29b3"
+  },
+  {
+    "pattern": "meal-planning",
+    "description": "6.58s family sharing food at table",
+    "fingerprint": "18f9f608834fcdbc76cd526a282259a9bf2ce543b0d927722497c283e9f1a9d1"
+  },
+  {
+    "pattern": "Seattle mobile video",
+    "description": "3.50s app order-ahead copy and 5.90s pickup-time selector",
+    "fingerprint": "5eaabc9aa325845622d251d03f0b8cc17ceac7830b4fbaac1fcc908de3e90583"
+  },
+  {
+    "pattern": "Inventory confirmed a caption",
+    "description": "caption only with Install Now",
+    "fingerprint": "c5722f26654da27c9de2deb7f081f8e917b601f6811385883f38449b0289ccfd"
+  },
+  {
+    "pattern": "awareness placement is",
+    "description": "“AI costs. Clearer ownership.” with team, project or key breakdown",
+    "fingerprint": "7875b0351c452f98475f215df3b0204f3a6e7fa61b2184ba03067da428a34ae9"
+  },
+  {
+    "pattern": "Provider-monitoring",
+    "description": "“AI spend changed. Know why.” with provider and model tracking",
+    "fingerprint": "4b6e11db359c62ef54e3206a6d8ec1e6d866a05dd0ef7448db695b2b18fe78bd"
+  },
+  {
+    "pattern": "can safely show",
+    "description": "single cocoa-topped Da Hong Pao cup with ingredient inset",
+    "fingerprint": "4d4abb679125e941c3e1d8aa5aff847bbc8bd6548d5bd078a65adee046c3f75b"
+  },
+  {
+    "pattern": "current pickup card",
+    "description": "two matcha drinks including a green-topped cup",
+    "fingerprint": "fd95bdf59fbb283435cb3615686fbc919202ee53580480bc625d376337a68045"
+  },
+  {
+    "pattern": "exactly one image",
+    "description": "hand holding dark red case with visible camera cutout",
+    "fingerprint": "6ec456025b453697028d6464137a6d405ebb29892ec4b21b800cd7a437ff67ad"
+  },
+  {
+    "pattern": "Swipe inventory",
+    "description": "multi-color gallery cover then dark-red in-hand tile 3",
+    "fingerprint": "7a2b2277c766b19e606eb3dfd868bff46e5835e6e780590331f05e7fb3ea2552"
+  },
+  {
+    "pattern": "silent graphic",
+    "description": "0.60s purple free gift promise and Secret Santa search line",
+    "fingerprint": "fc7fa787878596a46bc3102623477c673e51ac6fd8084e358e651b46eba6272a"
+  },
+  {
+    "pattern": "Talent window",
+    "description": "1.60s Postal Service booth and purple presenter board",
+    "fingerprint": "4cf170efe5053929dc5b9107d5d40999bb94e8fa3b5be366c08ec27c30f70121"
+  },
+  {
+    "pattern": "consideration page uses",
+    "description": "generic Kangoo Van title and electric route question",
+    "fingerprint": "04b24a1d8d3c8f1c99b06e4bb94eb22f886d8d8cb5b90e0ce169daa4d15f8517"
+  },
+  {
+    "pattern": "direct-booking",
+    "description": "Kangoo E-Tech Electric lettering over van by building",
+    "fingerprint": "023148a1972b512cf3786b5d0bbbf974818108d7a0bc78571fbab9bc431f01e6"
+  },
+  {
+    "pattern": "football-season",
+    "description": "football fantasy promotion and lineup panel",
+    "fingerprint": "cce85d68c164d3dfac95025a8fa050b61784009fcb18f19267b69161ef1d59e2"
+  },
+  {
+    "pattern": "Battle Royale",
+    "description": "Battle Royale lettering on black",
+    "fingerprint": "f758f2656e845da09a17fccbba56bd7225dc4a6777f8ec6b07667db957024b9b"
+  },
+  {
+    "pattern": "views-without",
+    "description": "woman at table and views without conversions hook",
+    "fingerprint": "6cbffaba440e36b088a6895821d551a3cd45f66b99e960cd3a548b2686c7852a"
+  },
+  {
+    "pattern": "first sandbox publish",
+    "description": "man on chair and sandbox walkthrough",
+    "fingerprint": "633e8995671c73fdd94168819713defe793f9497ad7558bba0dff937ebbd1f53"
+  },
+  {
+    "pattern": "Apple Watch close",
+    "description": "watch close-up with red face",
+    "fingerprint": "00ab53e70c549d75c89706bd3a812b075d0ebb3af9782e48602ade8c5cfdd108"
+  },
+  {
+    "pattern": "AirPods Max 2",
+    "description": "light AirPods Max 2 headphones",
+    "fingerprint": "efe84e2bab2b655698c0fa00a2d268697689673b5ec95c2e57793f6208c95e3e"
+  },
+  {
+    "pattern": "first app order browsing",
+    "description": "athlete holding phone",
+    "fingerprint": "9f05ec525dcdb5ed7f3831680472d246304d7666358866f7046d8b4d53f8a576"
+  },
+  {
+    "pattern": "early-access drop",
+    "description": "two models in red trousers",
+    "fingerprint": "9d3a4055edf6eb2e81ac3ec9bd280eb8c266151a02182e79c2c22b2aaa0f17b6"
+  },
+  {
+    "pattern": "weekend retailer",
+    "description": "weekend availability video",
+    "fingerprint": "862a88117b31dd10893992194808e57eed09104a38334ba14d03d22e66dd22d5"
+  },
+  {
+    "pattern": "festive get",
+    "description": "festive gathering video",
+    "fingerprint": "165c8c56b3da30fb2ab0ae2652cc726aeaae04c8707bf0988b2f759d2f67a82c"
+  },
+  {
+    "pattern": "cost and capacity",
+    "description": "server aisle and sizing message",
+    "fingerprint": "5b3e1624c8e790741691c52b1f5e3f1731a5069a1f0cb9ed9309557233db91cd"
+  },
+  {
+    "pattern": "AI factory build",
+    "description": "woman at equipment rack",
+    "fingerprint": "133a55783dbe8fedf428f469441869cd7677b1f3a1e431ba64053f90d8dec540"
+  },
+  {
+    "pattern": "QuietComfort",
+    "description": "QuietComfort Coastal Collection video",
+    "fingerprint": "42dc53cb2f6d77f6410b66d490ae06a2010d844b50975c9ee1ee2ca251470e8c"
+  },
+  {
+    "pattern": "open-ear earbuds",
+    "description": "Coastal Collection open-ear still",
+    "fingerprint": "64faf1eb290a440bedbefc9e2cb29f4cc3036f8f4f2f78382d3a95c325dae2b3"
+  },
+  {
+    "pattern": "preview wording",
+    "description": "scheduled-post preview checklist",
+    "fingerprint": "6a1b708601e0dee30c39a4058fb96a18e59f99eb4cf9a47c4f61a57224420003"
+  },
+  {
+    "pattern": "calendar-first",
+    "description": "calendar-first copy without checklist",
+    "fingerprint": "61a6f00220f424ed76390b73d0af70acf1c4cab31072797a3e66fe37fe11f38f"
+  },
+  {
+    "pattern": "Country Home",
+    "description": "Country Home play story",
+    "fingerprint": "c85a5991ec4a64c413b4e513d9ed11b399c66adf7896105bc80f29b6c24145bc"
+  },
+  {
+    "pattern": "Cozy Cottage",
+    "description": "Cozy Cottage gift copy",
+    "fingerprint": "4f8e6ddf4ce8cf691494c4a168cc20949f96f01841eff5ff98370e9ca5295c04"
+  },
+  {
+    "pattern": "Panchvati, Nashik parlour",
+    "description": "storefront above a Sambhajinagar address, flag location mismatch",
+    "fingerprint": "2e39d1e12f880a6317efee3ee005ab1020ed97b03784feb22823fed8eca5fd3f"
+  },
+  {
+    "pattern": "Parbhani participating",
+    "description": "red storefront on blue with Parbhani text",
+    "fingerprint": "872483d522a0ad007de48bcdddbae8cfa736690d27239e230a90bd20340fba0f"
+  }
+]
